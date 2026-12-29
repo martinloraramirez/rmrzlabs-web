@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RMRZ Labs — Ingeniería de Software, Plataformas SaaS & Cloud</title>
+    <meta name="description" content="Desarrollamos sistemas web, plataformas SaaS para negocios e infraestructura en la nube de alto rendimiento." />
+    <meta name="theme-color" content="#05070d" />
+
+    <!-- Vista previa profesional al compartir el enlace por WhatsApp -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://rmrzlabs.com/" />
+    <meta property="og:title" content="RMRZ Labs — Software, SaaS & Infraestructura Cloud" />
+    <meta property="og:description" content="Sistemas a medida, cartas digitales inteligentes con pedidos por WhatsApp y servidores listos para escalar." />
+    <meta property="og:image" content="https://rmrzlabs.com/assets/og-preview.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Favicon SVG futurista integrado -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%25' stop-color='%2300f0ff'/><stop offset='100%25' stop-color='%237c3aed'/></linearGradient></defs><rect width='64' height='64' rx='16' fill='%2305070d'/><rect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='url(%23g)' stroke-width='3'/><text x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='sans-serif' font-size='26' font-weight='800'>RL</text></svg>" />
+
+    <!-- Tipografías -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+    <!-- Barra neón de progreso de scroll -->
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <!-- Capas globales de fondo Parallax -->
+    <div class="bg-scene" aria-hidden="true">
+        <div class="bg-grid parallax-layer" data-speed="0.12"></div>
+        <div class="orb orb-cyan parallax-layer" data-speed="0.28" data-mouse="22"></div>
+        <div class="orb orb-violet parallax-layer" data-speed="-0.2" data-mouse="-18"></div>
+    </div>
+
+    <!-- Navegación flotante -->
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="#inicio" class="brand">
+                <span class="brand-mark">RL</span>
+                <span class="brand-name">RMRZ<span>LABS</span></span>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#producto">Restaurantes SaaS</a>
+                <a href="#servicios">Soluciones</a>
+                <a href="#proceso">Proceso</a>
+                <a href="#contacto" class="btn-nav-cta" data-wsp-link>Cotizar ahora</a>
+            </nav>
+
+            <button type="button" class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+                <span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. HERO PARALLAX MULTICAPA -->
+        <section id="inicio" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-copy reveal">
+                    <div class="hud-badge">
+                        <span class="pulse-dot"></span>
+                        <span>SISTEMAS EN PRODUCCIÓN • CLOUD NATIVE</span>
+                    </div>
+
+                    <h1 class="hero-title">
+                        Software que convierte tu negocio en una <span class="text-gradient">máquina digital</span>.
+                    </h1>
+
+                    <p class="hero-subtitle">
+                        Diseñamos plataformas SaaS, aplicaciones web de alto rendimiento e infraestructura en la nube sin caídas. Ingeniería real lista para vender desde el celular.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#" class="btn-primary-glow" data-wsp-link data-wsp-msg="Hola RMRZ Labs, visité su web y quiero cotizar un proyecto.">
+                            <span>Iniciar proyecto</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                        </a>
+                        <a href="#producto" class="btn-ghost">Ver plataforma en vivo</a>
+                    </div>
+
+                    <div class="hero-metrics">
+                        <div class="metric-item">
+                            <strong data-counter="99.9" data-suffix="%">99.9%</strong>
+                            <span>Uptime Cloud</span>
+                        </div>
+                        <div class="metric-item">
+                            <strong data-counter="60" data-suffix=" FPS">60 FPS</strong>
+                            <span>UX Móvil Fluida</span>
+                        </div>
+                        <div class="metric-item">
+                            <strong data-counter="24" data-suffix="/7">24/7</strong>
+                            <span>Operación Continua</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Escena Parallax 3D: Panel Desktop + Móvil flotando a distinta velocidad -->
+                <div class="hero-stage">
+                    <div class="device-window parallax-layer" data-speed="0.14" data-mouse="12">
+                        <div class="window-bar">
+                            <div class="window-dots"><i></i><i></i><i></i></div>
+                            <span class="window-url">panel.rmrzlabs.com</span>
+                            <span class="window-status">LIVE</span>
+                        </div>
+                        <div class="window-body">
+                            <div class="dash-row">
+                                <div class="dash-stat">
+                                    <small>Pedidos Hoy</small>
+                                    <b>+148</b>
+                                </div>
+                                <div class="dash-stat accent">
+                                    <small>Tiempo Resp.</small>
+                                    <b>42 ms</b>
+                                </div>
+                            </div>
+                            <div class="dash-bars" aria-hidden="true">
+                                <span style="--h: 42%"></span>
+                                <span style="--h: 68%"></span>
+                                <span style="--h: 55%"></span>
+                                <span style="--h: 88%"></span>
+                                <span style="--h: 74%"></span>
+                                <span style="--h: 96%"></span>
+                            </div>
+                            <div class="dash-log">
+                                <span>[OK] Subdominio SSL activo</span>
+                                <span>[OK] Pedido #PED-0148 enviado a WhatsApp</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="device-phone parallax-layer" data-speed="-0.18" data-mouse="-16">
+                        <div class="phone-notch"></div>
+                        <div class="phone-screen">
+                            <div class="phone-chip">Carta QR • Multi-Sede</div>
+                            <div class="phone-title">Ceviche Especial</div>
+                            <div class="phone-price">S/ 38.00</div>
+                            <div class="phone-option active"><span>Sin picante</span><span>✓</span></div>
+                            <div class="phone-option"><span>Extra cancha</span><span>+ S/ 3</span></div>
+                            <div class="phone-cta">Pedir por WhatsApp →</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. PRODUCTO ESTRELLA (SHOWCASE) -->
+        <section id="producto" class="section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-kicker">// PRODUCTO ESTRELLA</span>
+                    <h2>Plataforma SaaS para Restaurantes & Delivery</h2>
+                    <p>Tu propia web con subdominio profesional, carta interactiva, PDF con QR permanente y pedidos directo a tu WhatsApp sin pagar comisiones por venta.</p>
+                </div>
+
+                <div class="showcase-panel reveal">
+                    <div class="showcase-features">
+                        <div class="feature-line">
+                            <span class="feature-num">01</span>
+                            <div>
+                                <h3>Cero comisiones por pedido</h3>
+                                <p>Cada venta llega directo al WhatsApp real de la sede correspondiente y queda registrada en tu panel.</p>
+                            </div>
+                        </div>
+                        <div class="feature-line">
+                            <span class="feature-num">02</span>
+                            <div>
+                                <h3>Carta Digital + QR PDF que nunca caduca</h3>
+                                <p>Actualiza precios o platos desde tu celular en segundos sin volver a imprimir los QR de tus mesas.</p>
+                            </div>
+                        </div>
+                        <div class="feature-line">
+                            <span class="feature-num">03</span>
+                            <div>
+                                <h3>Multi-Sede, Modo Oscuro y Seguimiento</h3>
+                                <p>Tus clientes revisan el estado de su pedido con su celular y reciben atención rápida desde cualquier equipo.</p>
+                            </div>
+                        </div>
+
+                        <div class="showcase-actions">
+                            <a href="#" class="btn-primary-glow" data-demo-link target="_blank" rel="noopener noreferrer">
+                                Explorar Demo Interactiva
+                            </a>
+                            <a href="#" class="btn-ghost" data-wsp-link data-wsp-msg="Hola RMRZ Labs, quiero una demo de la Plataforma de Restaurantes para mi negocio.">
+                                Solicitar para mi local
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="showcase-visual parallax-layer" data-speed="0.1">
+                        <div class="code-card">
+                            <div class="code-header">
+                                <span>architecture.rmrz</span>
+                                <span class="tag-cloud">OCI • HTTPS • SSL</span>
+                            </div>
+<pre><code><span class="c-muted">// Despliegue multi-tenant automatizado</span>
+<span class="c-cyan">tenant</span>: <span class="c-green">"tunegocio.rmrzlabs.com"</span>
+<span class="c-cyan">ssl</span>:    <span class="c-green">"TLS 1.3 Full Strict"</span>
+<span class="c-cyan">menu</span>:   [<span class="c-violet">"Carta Interactiva"</span>, <span class="c-violet">"QR PDF"</span>]
+<span class="c-cyan">orders</span>: <span class="c-green">"WhatsApp + Panel Tiempo Real"</span>
+<span class="c-cyan">status</span>: <span class="c-green">"READY_FOR_SCALE"</span></code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. BENTO GRID FUTURISTA (SPOTLIGHT AL CURSOR) -->
+        <section id="servicios" class="section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-kicker">// CAPACIDADES</span>
+                    <h2>Tecnología construida para durar</h2>
+                    <p>No entregamos plantillas genéricas. Diseñamos arquitectura limpia pensada desde el día uno para correr en producción.</p>
+                </div>
+
+                <div class="bento-grid">
+                    <article class="bento-card bento-wide reveal">
+                        <span class="bento-tag">FULL-STACK • .NET & WEB</span>
+                        <h3>Sistemas Web & SaaS a Medida</h3>
+                        <p>Portales administrativos, control de inventario, reservas, facturación y plataformas multi-cliente con seguridad por roles y bases de datos optimizadas.</p>
+                        <div class="tech-pills">
+                            <span>C# / .NET</span><span>PostgreSQL</span><span>SQL Server</span><span>REST APIs</span>
+                        </div>
+                    </article>
+
+                    <article class="bento-card reveal">
+                        <span class="bento-tag">CLOUD & LINUX</span>
+                        <h3>Servidores & Despliegue Cloud</h3>
+                        <p>Configuración de servidores en AWS y Oracle Cloud, Docker, Nginx, certificados SSL y respaldos automáticos.</p>
+                        <div class="tech-pills">
+                            <span>AWS</span><span>Ubuntu</span><span>Docker</span><span>Nginx</span>
+                        </div>
+                    </article>
+
+                    <article class="bento-card reveal">
+                        <span class="bento-tag">REDES & SEGURIDAD</span>
+                        <h3>Infraestructura & VPN Privada</h3>
+                        <p>Segmentación de redes, acceso remoto cifrado, Active Directory y protección de datos para oficinas y negocios.</p>
+                        <div class="tech-pills">
+                            <span>Tailscale</span><span>MikroTik</span><span>Cloudflare</span>
+                        </div>
+                    </article>
+
+                    <article class="bento-card bento-wide reveal">
+                        <span class="bento-tag">EXPERIENCIA DE USUARIO</span>
+                        <h3>Landing Pages de Alto Impacto</h3>
+                        <p>Interfaces ultra rápidas, animaciones fluidas a 60 FPS y optimización móvil pensada para convertir visitas de WhatsApp, Instagram y TikTok en clientes reales.</p>
+                        <div class="tech-pills">
+                            <span>Parallax GPU</span><span>SEO Técnico</span><span>Mobile-First</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. PROCESO EN LÍNEA DE TIEMPO -->
+        <section id="proceso" class="section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-kicker">// METODOLOGÍA</span>
+                    <h2>De la idea a producción sin fricción</h2>
+                </div>
+
+                <div class="timeline-grid">
+                    <div class="step-card reveal">
+                        <span class="step-index">01</span>
+                        <h3>Diagnóstico</h3>
+                        <p>Analizamos tu operación actual y definimos exactamente qué necesita tu negocio para vender o ahorrar tiempo.</p>
+                    </div>
+                    <div class="step-card reveal">
+                        <span class="step-index">02</span>
+                        <h3>Diseño & Prototipo</h3>
+                        <p>Creamos una interfaz moderna y práctica, validada en celular antes de pasar a producción.</p>
+                    </div>
+                    <div class="step-card reveal">
+                        <span class="step-index">03</span>
+                        <h3>Despliegue Cloud</h3>
+                        <p>Publicamos con dominio propio, HTTPS, base de datos protegida y velocidad garantizada.</p>
+                    </div>
+                    <div class="step-card reveal">
+                        <span class="step-index">04</span>
+                        <h3>Soporte Directo</h3>
+                        <p>Acompañamiento real post-entrega, actualizaciones continuas y respaldo técnico cuando lo necesites.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. CIERRE / CTA CONTACTO -->
+        <section id="contacto" class="section cta-section">
+            <div class="container">
+                <div class="cta-box reveal">
+                    <span class="section-kicker">// CONVERSEMOS</span>
+                    <h2>¿Listo para llevar tu negocio al siguiente nivel?</h2>
+                    <p>Escríbenos directo por WhatsApp y te mostramos una demo funcionando en tiempo real.</p>
+                    <div class="cta-actions">
+                        <a href="#" class="btn-primary-glow" data-wsp-link data-wsp-msg="Hola RMRZ Labs, quiero información sobre sus sistemas y desarrollo web.">
+                            Hablar por WhatsApp
+                        </a>
+                        <a href="mailto:help@rmrzlabs.com" class="btn-ghost" data-email-link>help@rmrzlabs.com</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div>
+                <span class="brand-name">RMRZ<span>LABS</span></span>
+                <p>Ingeniería de Software & Soluciones Cloud • Perú / Remoto Global</p>
+            </div>
+            <div class="footer-meta">
+                <span>© <span id="anioActual"></span> RMRZ Labs. Todos los derechos reservados.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón flotante discreto de WhatsApp -->
+    <a href="#" class="wsp-float" data-wsp-link data-wsp-msg="Hola RMRZ Labs, vengo desde rmrzlabs.com" aria-label="Escribir por WhatsApp">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.6 5.95L0 24l6.33-1.66a11.85 11.85 0 0 0 5.73 1.46h.01c6.55 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.07 21.8h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.91-9.89 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.89-9.89 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/></svg>
+    </a>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
