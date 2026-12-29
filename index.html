@@ -3,15 +3,15 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>RMRZ Labs — Ingeniería de Software, Plataformas SaaS & Cloud</title>
-    <meta name="description" content="Desarrollamos sistemas web, plataformas SaaS para negocios e infraestructura en la nube de alto rendimiento." />
+    <title>RMRZ Labs — Ingeniería de Software, Infraestructura Cloud & SaaS</title>
+    <meta name="description" content="Sistemas de procesos internos a medida, integraciones Git/APIs, infraestructura Cloud y On-Premise, soporte técnico y plataformas SaaS." />
     <meta name="theme-color" content="#05070d" />
 
     <!-- Vista previa profesional al compartir el enlace por WhatsApp -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://rmrzlabs.com/" />
-    <meta property="og:title" content="RMRZ Labs — Software, SaaS & Infraestructura Cloud" />
-    <meta property="og:description" content="Sistemas a medida, cartas digitales inteligentes con pedidos por WhatsApp y servidores listos para escalar." />
+    <meta property="og:title" content="RMRZ Labs — Software a Medida, Cloud & Automatización" />
+    <meta property="og:description" content="Procesos internos, integraciones CI/CD y APIs, servidores AWS/OCI/Linux, soporte técnico y plataformas SaaS en producción." />
     <meta property="og:image" content="https://rmrzlabs.com/assets/og-preview.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -25,7 +25,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
 
-    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/styles.css?v=2" />
 </head>
 <body>
     <!-- Barra neón de progreso de scroll -->
@@ -47,9 +47,11 @@
             </a>
 
             <nav class="nav-links" id="navLinks">
-                <a href="#producto">Restaurantes SaaS</a>
+                <a href="#evolucion">Arquitectura</a>
                 <a href="#servicios">Soluciones</a>
+                <a href="#producto">Restaurantes SaaS</a>
                 <a href="#proceso">Proceso</a>
+                <a href="#" data-github-link target="_blank" rel="noopener noreferrer">GitHub</a>
                 <a href="#contacto" class="btn-nav-cta" data-wsp-link>Cotizar ahora</a>
             </nav>
 
@@ -66,23 +68,25 @@
                 <div class="hero-copy reveal">
                     <div class="hud-badge">
                         <span class="pulse-dot"></span>
-                        <span>SISTEMAS EN PRODUCCIÓN • CLOUD NATIVE</span>
+                        <span>SOFTWARE • CLOUD • INFRAESTRUCTURA</span>
                     </div>
 
                     <h1 class="hero-title">
-                        Software que convierte tu negocio en una <span class="text-gradient">máquina digital</span>.
+                        Ingeniería digital que convierte tu operación en un <span class="text-gradient">sistema imparable</span>.
                     </h1>
 
                     <p class="hero-subtitle">
-                        Diseñamos plataformas SaaS, aplicaciones web de alto rendimiento e infraestructura en la nube sin caídas. Ingeniería real lista para vender desde el celular.
+                        Desarrollamos sistemas de procesos internos a medida, integraciones con Git y APIs, infraestructura Cloud y On-Premise, soporte técnico especializado y plataformas SaaS listas para producción.
                     </p>
 
                     <div class="hero-actions">
-                        <a href="#" class="btn-primary-glow" data-wsp-link data-wsp-msg="Hola RMRZ Labs, visité su web y quiero cotizar un proyecto.">
+                        <a href="#" class="btn-primary-glow" data-wsp-link data-wsp-msg="Hola RMRZ Labs, visité rmrzlabs.com y quiero cotizar un sistema o servicio TI.">
                             <span>Iniciar proyecto</span>
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7" /></svg>
                         </a>
-                        <a href="#producto" class="btn-ghost">Ver plataforma en vivo</a>
+                        <a href="#" class="btn-ghost" data-github-link target="_blank" rel="noopener noreferrer">
+                            Ver código en GitHub
+                        </a>
                     </div>
 
                     <div class="hero-metrics">
@@ -91,8 +95,8 @@
                             <span>Uptime Cloud</span>
                         </div>
                         <div class="metric-item">
-                            <strong data-counter="60" data-suffix=" FPS">60 FPS</strong>
-                            <span>UX Móvil Fluida</span>
+                            <strong data-counter="100" data-suffix="%">100%</strong>
+                            <span>CI/CD Automatizado</span>
                         </div>
                         <div class="metric-item">
                             <strong data-counter="24" data-suffix="/7">24/7</strong>
@@ -101,36 +105,36 @@
                     </div>
                 </div>
 
-                <!-- Escena Parallax 3D: Panel Desktop + Móvil flotando a distinta velocidad -->
+                <!-- Escena Parallax 3D: Panel Corporativo + App Móvil -->
                 <div class="hero-stage">
                     <div class="device-window parallax-layer" data-speed="0.14" data-mouse="12">
                         <div class="window-bar">
                             <div class="window-dots"><i></i><i></i><i></i></div>
-                            <span class="window-url">panel.rmrzlabs.com</span>
-                            <span class="window-status">LIVE</span>
+                            <span class="window-url">core.rmrzlabs.com</span>
+                            <span class="window-status">ONLINE</span>
                         </div>
                         <div class="window-body">
                             <div class="dash-row">
                                 <div class="dash-stat">
-                                    <small>Pedidos Hoy</small>
-                                    <b>+148</b>
+                                    <small>Procesos Activos</small>
+                                    <b>+240</b>
                                 </div>
                                 <div class="dash-stat accent">
-                                    <small>Tiempo Resp.</small>
-                                    <b>42 ms</b>
+                                    <small>Deploy CI/CD</small>
+                                    <b>31 s</b>
                                 </div>
                             </div>
                             <div class="dash-bars" aria-hidden="true">
-                                <span style="--h: 42%"></span>
-                                <span style="--h: 68%"></span>
-                                <span style="--h: 55%"></span>
-                                <span style="--h: 88%"></span>
-                                <span style="--h: 74%"></span>
+                                <span style="--h: 48%"></span>
+                                <span style="--h: 72%"></span>
+                                <span style="--h: 60%"></span>
+                                <span style="--h: 90%"></span>
+                                <span style="--h: 78%"></span>
                                 <span style="--h: 96%"></span>
                             </div>
                             <div class="dash-log">
-                                <span>[OK] Subdominio SSL activo</span>
-                                <span>[OK] Pedido #PED-0148 enviado a WhatsApp</span>
+                                <span>[OK] AWS / OCI + VPN Tailscale activa</span>
+                                <span>[OK] API REST &amp; PostgreSQL sincronizados</span>
                             </div>
                         </div>
                     </div>
@@ -138,25 +142,138 @@
                     <div class="device-phone parallax-layer" data-speed="-0.18" data-mouse="-16">
                         <div class="phone-notch"></div>
                         <div class="phone-screen">
-                            <div class="phone-chip">Carta QR • Multi-Sede</div>
-                            <div class="phone-title">Ceviche Especial</div>
-                            <div class="phone-price">S/ 38.00</div>
-                            <div class="phone-option active"><span>Sin picante</span><span>✓</span></div>
-                            <div class="phone-option"><span>Extra cancha</span><span>+ S/ 3</span></div>
-                            <div class="phone-cta">Pedir por WhatsApp →</div>
+                            <div class="phone-chip">Control Operativo • Móvil</div>
+                            <div class="phone-title">Reporte Diario</div>
+                            <div class="phone-price">SLA 99.4%</div>
+                            <div class="phone-option active"><span>Activos validados</span><span>✓</span></div>
+                            <div class="phone-option"><span>Sync Git / API</span><span>AUTO</span></div>
+                            <div class="phone-cta">Abrir Panel en Vivo →</div>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- 2. PRODUCTO ESTRELLA (SHOWCASE) -->
+        <!-- 2. SCROLLYTELLING CINEMATOGRÁFICO (NUBES -> WEBS -> PERSONAS) -->
+        <section id="evolucion" class="story-section" aria-label="Evolución de infraestructura a personas">
+            <div class="story-sticky">
+                <!-- Escena 1: Nubes / Infraestructura Cloud -->
+                <div class="story-scene" data-scene="0">
+                    <img src="assets/escena-nubes.webp" alt="" class="story-bg-img" loading="eager" onerror="this.style.display='none'" />
+                    <div class="cloud-veil cloud-left" id="cloudLeft" aria-hidden="true"></div>
+                    <div class="cloud-veil cloud-right" id="cloudRight" aria-hidden="true"></div>
+                    <div class="story-scrim"></div>
+                    <div class="container story-content">
+                        <span class="section-kicker">// 01 • INFRAESTRUCTURA EN LA NUBE</span>
+                        <h2>Atravesamos la complejidad de tus servidores</h2>
+                        <p>Arquitectura sólida en AWS, Oracle Cloud, Windows Server, Linux, Docker y redes seguras con MikroTik y VPN antes de escribir la primera pantalla.</p>
+                        <div class="story-tags">
+                            <span>AWS &amp; OCI</span><span>Active Directory</span><span>Docker</span><span>Tailscale VPN</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Escena 2: Webs / Sistemas Internos / Integraciones -->
+                <div class="story-scene" data-scene="1">
+                    <img src="assets/escena-webs.webp" alt="" class="story-bg-img" loading="eager" onerror="this.style.display='none'" />
+                    <div class="story-web-grid" aria-hidden="true">
+                        <div class="holo-tile"><span>.NET + SQL</span><b>Control Interno &amp; Activos</b></div>
+                        <div class="holo-tile"><span>GIT / CI-CD</span><b>Despliegues Automáticos</b></div>
+                        <div class="holo-tile"><span>APIS REST</span><b>Sincronización en Tiempo Real</b></div>
+                    </div>
+                    <div class="story-scrim"></div>
+                    <div class="container story-content">
+                        <span class="section-kicker">// 02 • SOFTWARE &amp; AUTOMATIZACIÓN</span>
+                        <h2>Sistemas web conectados a tu operación real</h2>
+                        <p>Plataformas internas de inventarios, reportes automatizados, flujos con Git y consumo de APIs externas diseñadas para no detenerse nunca.</p>
+                        <div class="story-tags">
+                            <span>C# / .NET</span><span>PostgreSQL &amp; SQL Server</span><span>GitHub Actions</span><span>APIs</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Escena 3: Personas y Equipos Reales -->
+                <div class="story-scene" data-scene="2">
+                    <img src="assets/escena-personas.webp" alt="Equipos trabajando con sistemas digitales" class="story-bg-img" loading="eager" onerror="this.style.display='none'" />
+                    <div class="story-scrim"></div>
+                    <div class="container story-content">
+                        <span class="section-kicker">// 03 • IMPACTO EN PERSONAS</span>
+                        <h2>Tecnología clara que tu equipo sí disfruta usar</h2>
+                        <p>Interfaces rápidas desde oficina o celular, acompañadas de soporte técnico directo remoto y presencial para que tu negocio crezca sin fricción.</p>
+                        <div class="story-tags">
+                            <span>Equipos Productivos</span><span>Soporte Directo</span><span>Escalable</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- HUD inferior de progreso de los 3 actos -->
+                <div class="story-hud" aria-hidden="true">
+                    <div class="story-steps">
+                        <span class="story-step is-active" data-step="0">01 Nube</span>
+                        <span class="story-step" data-step="1">02 Sistemas</span>
+                        <span class="story-step" data-step="2">03 Personas</span>
+                    </div>
+                    <div class="story-bar"><i id="storyBarFill"></i></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. BENTO GRID FUTURISTA: OFERTA INTEGRAL DE RMRZ LABS -->
+        <section id="servicios" class="section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-kicker">// CAPACIDADES INTEGRALES</span>
+                    <h2>Soluciones reales de software e infraestructura</h2>
+                    <p>Construimos desde sistemas corporativos internos hasta la arquitectura de red y nube que los mantiene operando 24/7.</p>
+                </div>
+
+                <div class="bento-grid">
+                    <article class="bento-card bento-wide reveal">
+                        <span class="bento-tag">PROCESOS INTERNOS A MEDIDA</span>
+                        <h3>Sistemas Operativos &amp; Gestión Corporativa</h3>
+                        <p>Plataformas web hechas a la medida de tu empresa: control de inventarios, gestión de activos y equipos, asistencias, reportes automatizados y paneles por roles.</p>
+                        <div class="tech-pills">
+                            <span>C# / .NET</span><span>ASP.NET Core</span><span>SQL Server</span><span>PostgreSQL</span>
+                        </div>
+                    </article>
+
+                    <article class="bento-card reveal">
+                        <span class="bento-tag">DEVOPS &amp; CONECTIVIDAD</span>
+                        <h3>Integraciones Git, CI/CD &amp; APIs</h3>
+                        <p>Automatizamos despliegues con GitHub Actions, integramos APIs externas, alertas automáticas por correo y sincronización de bases de datos.</p>
+                        <div class="tech-pills">
+                            <span>Git / CI-CD</span><span>REST APIs</span><span>Webhooks</span><span>Automatización</span>
+                        </div>
+                    </article>
+
+                    <article class="bento-card reveal">
+                        <span class="bento-tag">SOPORTE ESPECIALIZADO</span>
+                        <h3>Soporte Técnico Empresarial</h3>
+                        <p>Atención remota y presencial para empresas y negocios: mantenimiento preventivo, recuperación, optimización de equipos y continuidad operativa.</p>
+                        <div class="tech-pills">
+                            <span>Remoto</span><span>Presencial</span><span>Diagnóstico TI</span>
+                        </div>
+                    </article>
+
+                    <article class="bento-card bento-wide reveal">
+                        <span class="bento-tag">CLOUD &amp; ON-PREMISE</span>
+                        <h3>Servidores, Redes Corporativas &amp; VPN</h3>
+                        <p>Implementación y administración de infraestructura en AWS y Oracle Cloud, Windows Server con Active Directory, Ubuntu Server, Docker, segmentación VLAN con MikroTik y acceso remoto cifrado.</p>
+                        <div class="tech-pills">
+                            <span>AWS</span><span>Oracle Cloud</span><span>Windows Server</span><span>Active Directory</span><span>Linux / Docker</span><span>MikroTik</span><span>Tailscale VPN</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. PRODUCTO DESTACADO (SAAS RESTAURANTES) -->
         <section id="producto" class="section">
             <div class="container">
                 <div class="section-head reveal">
-                    <span class="section-kicker">// PRODUCTO ESTRELLA</span>
-                    <h2>Plataforma SaaS para Restaurantes & Delivery</h2>
-                    <p>Tu propia web con subdominio profesional, carta interactiva, PDF con QR permanente y pedidos directo a tu WhatsApp sin pagar comisiones por venta.</p>
+                    <span class="section-kicker">// PRODUCTO PROPIO DESTACADO</span>
+                    <h2>Plataforma SaaS para Restaurantes &amp; Delivery</h2>
+                    <p>Uno de nuestros desarrollos en producción: subdominio propio con SSL, carta digital interactiva, PDF con QR permanente y pedidos directos por WhatsApp sin comisiones.</p>
                 </div>
 
                 <div class="showcase-panel reveal">
@@ -164,31 +281,31 @@
                         <div class="feature-line">
                             <span class="feature-num">01</span>
                             <div>
-                                <h3>Cero comisiones por pedido</h3>
-                                <p>Cada venta llega directo al WhatsApp real de la sede correspondiente y queda registrada en tu panel.</p>
+                                <h3>Cero comisiones por venta</h3>
+                                <p>Cada pedido se registra en el panel administrativo y se despacha directo al WhatsApp real de la sede correspondiente.</p>
                             </div>
                         </div>
                         <div class="feature-line">
                             <span class="feature-num">02</span>
                             <div>
-                                <h3>Carta Digital + QR PDF que nunca caduca</h3>
-                                <p>Actualiza precios o platos desde tu celular en segundos sin volver a imprimir los QR de tus mesas.</p>
+                                <h3>Carta Digital + QR PDF permanente</h3>
+                                <p>Actualiza precios, fotos optimizadas o disponibilidad desde el celular sin volver a imprimir los códigos QR de las mesas.</p>
                             </div>
                         </div>
                         <div class="feature-line">
                             <span class="feature-num">03</span>
                             <div>
-                                <h3>Multi-Sede, Modo Oscuro y Seguimiento</h3>
-                                <p>Tus clientes revisan el estado de su pedido con su celular y reciben atención rápida desde cualquier equipo.</p>
+                                <h3>Arquitectura Multi-Sede en la Nube</h3>
+                                <p>Aislamiento por cliente, recuperación segura de claves, modo oscuro y velocidad pensada para abrir desde WhatsApp o redes.</p>
                             </div>
                         </div>
 
                         <div class="showcase-actions">
-                            <a href="#" class="btn-primary-glow" data-demo-link target="_blank" rel="noopener noreferrer">
-                                Explorar Demo Interactiva
+                            <a href="#" class="btn-primary-glow" data-demo-link>
+                                Solicitar Demo en Vivo
                             </a>
-                            <a href="#" class="btn-ghost" data-wsp-link data-wsp-msg="Hola RMRZ Labs, quiero una demo de la Plataforma de Restaurantes para mi negocio.">
-                                Solicitar para mi local
+                            <a href="#" class="btn-ghost" data-wsp-link data-wsp-msg="Hola RMRZ Labs, quiero información sobre la Plataforma SaaS para Restaurantes.">
+                                Cotizar para mi local
                             </a>
                         </div>
                     </div>
@@ -202,8 +319,8 @@
 <pre><code><span class="c-muted">// Despliegue multi-tenant automatizado</span>
 <span class="c-cyan">tenant</span>: <span class="c-green">"tunegocio.rmrzlabs.com"</span>
 <span class="c-cyan">ssl</span>:    <span class="c-green">"TLS 1.3 Full Strict"</span>
-<span class="c-cyan">menu</span>:   [<span class="c-violet">"Carta Interactiva"</span>, <span class="c-violet">"QR PDF"</span>]
-<span class="c-cyan">orders</span>: <span class="c-green">"WhatsApp + Panel Tiempo Real"</span>
+<span class="c-cyan">stack</span>:  [<span class="c-violet">".NET"</span>, <span class="c-violet">"PostgreSQL"</span>, <span class="c-violet">"Nginx"</span>]
+<span class="c-cyan">ci_cd</span>:  <span class="c-green">"GitHub Actions -> Production"</span>
 <span class="c-cyan">status</span>: <span class="c-green">"READY_FOR_SCALE"</span></code></pre>
                         </div>
                     </div>
@@ -211,98 +328,52 @@
             </div>
         </section>
 
-        <!-- 3. BENTO GRID FUTURISTA (SPOTLIGHT AL CURSOR) -->
-        <section id="servicios" class="section">
-            <div class="container">
-                <div class="section-head reveal">
-                    <span class="section-kicker">// CAPACIDADES</span>
-                    <h2>Tecnología construida para durar</h2>
-                    <p>No entregamos plantillas genéricas. Diseñamos arquitectura limpia pensada desde el día uno para correr en producción.</p>
-                </div>
-
-                <div class="bento-grid">
-                    <article class="bento-card bento-wide reveal">
-                        <span class="bento-tag">FULL-STACK • .NET & WEB</span>
-                        <h3>Sistemas Web & SaaS a Medida</h3>
-                        <p>Portales administrativos, control de inventario, reservas, facturación y plataformas multi-cliente con seguridad por roles y bases de datos optimizadas.</p>
-                        <div class="tech-pills">
-                            <span>C# / .NET</span><span>PostgreSQL</span><span>SQL Server</span><span>REST APIs</span>
-                        </div>
-                    </article>
-
-                    <article class="bento-card reveal">
-                        <span class="bento-tag">CLOUD & LINUX</span>
-                        <h3>Servidores & Despliegue Cloud</h3>
-                        <p>Configuración de servidores en AWS y Oracle Cloud, Docker, Nginx, certificados SSL y respaldos automáticos.</p>
-                        <div class="tech-pills">
-                            <span>AWS</span><span>Ubuntu</span><span>Docker</span><span>Nginx</span>
-                        </div>
-                    </article>
-
-                    <article class="bento-card reveal">
-                        <span class="bento-tag">REDES & SEGURIDAD</span>
-                        <h3>Infraestructura & VPN Privada</h3>
-                        <p>Segmentación de redes, acceso remoto cifrado, Active Directory y protección de datos para oficinas y negocios.</p>
-                        <div class="tech-pills">
-                            <span>Tailscale</span><span>MikroTik</span><span>Cloudflare</span>
-                        </div>
-                    </article>
-
-                    <article class="bento-card bento-wide reveal">
-                        <span class="bento-tag">EXPERIENCIA DE USUARIO</span>
-                        <h3>Landing Pages de Alto Impacto</h3>
-                        <p>Interfaces ultra rápidas, animaciones fluidas a 60 FPS y optimización móvil pensada para convertir visitas de WhatsApp, Instagram y TikTok en clientes reales.</p>
-                        <div class="tech-pills">
-                            <span>Parallax GPU</span><span>SEO Técnico</span><span>Mobile-First</span>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- 4. PROCESO EN LÍNEA DE TIEMPO -->
+        <!-- 5. PROCESO EN LÍNEA DE TIEMPO -->
         <section id="proceso" class="section">
             <div class="container">
                 <div class="section-head reveal">
                     <span class="section-kicker">// METODOLOGÍA</span>
-                    <h2>De la idea a producción sin fricción</h2>
+                    <h2>De la necesidad a producción sin fricción</h2>
                 </div>
 
                 <div class="timeline-grid">
                     <div class="step-card reveal">
                         <span class="step-index">01</span>
                         <h3>Diagnóstico</h3>
-                        <p>Analizamos tu operación actual y definimos exactamente qué necesita tu negocio para vender o ahorrar tiempo.</p>
+                        <p>Revisamos tus procesos internos, infraestructura actual y objetivos para definir el alcance exacto.</p>
                     </div>
                     <div class="step-card reveal">
                         <span class="step-index">02</span>
-                        <h3>Diseño & Prototipo</h3>
-                        <p>Creamos una interfaz moderna y práctica, validada en celular antes de pasar a producción.</p>
+                        <h3>Arquitectura &amp; Desarrollo</h3>
+                        <p>Construimos el software o red con buenas prácticas, control de versiones en Git y pruebas continuas.</p>
                     </div>
                     <div class="step-card reveal">
                         <span class="step-index">03</span>
-                        <h3>Despliegue Cloud</h3>
-                        <p>Publicamos con dominio propio, HTTPS, base de datos protegida y velocidad garantizada.</p>
+                        <h3>Pase a Producción</h3>
+                        <p>Desplegamos en servidores Cloud o locales con HTTPS, seguridad, backups y monitoreo activo.</p>
                     </div>
                     <div class="step-card reveal">
                         <span class="step-index">04</span>
-                        <h3>Soporte Directo</h3>
-                        <p>Acompañamiento real post-entrega, actualizaciones continuas y respaldo técnico cuando lo necesites.</p>
+                        <h3>Soporte Continuo</h3>
+                        <p>Acompañamiento técnico directo remoto o presencial para evolucionar tu plataforma sin caídas.</p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- 5. CIERRE / CTA CONTACTO -->
+        <!-- 6. CIERRE / CTA CONTACTO -->
         <section id="contacto" class="section cta-section">
             <div class="container">
                 <div class="cta-box reveal">
                     <span class="section-kicker">// CONVERSEMOS</span>
-                    <h2>¿Listo para llevar tu negocio al siguiente nivel?</h2>
-                    <p>Escríbenos directo por WhatsApp y te mostramos una demo funcionando en tiempo real.</p>
+                    <h2>¿Listo para modernizar tu empresa o proyecto?</h2>
+                    <p>Escríbenos por WhatsApp, revisa nuestros repositorios en GitHub o envíanos un correo para evaluar tu requerimiento.</p>
                     <div class="cta-actions">
-                        <a href="#" class="btn-primary-glow" data-wsp-link data-wsp-msg="Hola RMRZ Labs, quiero información sobre sus sistemas y desarrollo web.">
+                        <a href="#" class="btn-primary-glow" data-wsp-link data-wsp-msg="Hola RMRZ Labs, quiero conversar sobre un proyecto de software o infraestructura.">
                             Hablar por WhatsApp
+                        </a>
+                        <a href="#" class="btn-ghost" data-github-link target="_blank" rel="noopener noreferrer">
+                            GitHub (@martinloraramirez)
                         </a>
                         <a href="mailto:help@rmrzlabs.com" class="btn-ghost" data-email-link>help@rmrzlabs.com</a>
                     </div>
@@ -315,9 +386,11 @@
         <div class="container footer-inner">
             <div>
                 <span class="brand-name">RMRZ<span>LABS</span></span>
-                <p>Ingeniería de Software & Soluciones Cloud • Perú / Remoto Global</p>
+                <p>Ingeniería de Software, Cloud &amp; Infraestructura TI • Perú / Remoto Global</p>
             </div>
             <div class="footer-meta">
+                <a href="#" data-github-link target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a>
+                <span>•</span>
                 <span>© <span id="anioActual"></span> RMRZ Labs. Todos los derechos reservados.</span>
             </div>
         </div>
@@ -325,9 +398,9 @@
 
     <!-- Botón flotante discreto de WhatsApp -->
     <a href="#" class="wsp-float" data-wsp-link data-wsp-msg="Hola RMRZ Labs, vengo desde rmrzlabs.com" aria-label="Escribir por WhatsApp">
-        <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.6 5.95L0 24l6.33-1.66a11.85 11.85 0 0 0 5.73 1.46h.01c6.55 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.07 21.8h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.91-9.89 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.89-9.89 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/></svg>
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.6 5.95L0 24l6.33-1.66a11.85 11.85 0 0 0 5.73 1.46h.01c6.55 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.07 21.8h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.91-9.89 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.89-9.89 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z" /></svg>
     </a>
 
-    <script src="js/main.js"></script>
+    <script src="js/main.js?v=2"></script>
 </body>
 </html>
