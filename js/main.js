@@ -4,7 +4,7 @@
         whatsappNumero: '51912767005',
         correoContacto: 'help@rmrzlabs.com',
         githubUrl: 'https://github.com/martinloraramirez',
-        urlDemoRestaurante: '#contacto' // Cuando tengas tu demo pública, cambia a 'https://demo.rmrzlabs.com'
+        urlDemoRestaurante: 'https://demo.rmrzlabs.com' // Cuando tengas tu demo pública, cambia a 'https://demo.rmrzlabs.com'
     };
 
     // Inyectar enlaces centralizados
